@@ -1,0 +1,12 @@
+resilience4j:
+  retry:
+    instances:
+      employeeRetry:
+        maxRetryAttempts: 3
+        waitDuration: 5s
+  ratelimiter:
+    instance:
+      employeeRateLimiter:
+        limitRefreshPeriod: 5s
+        limitForPeriod: 1
+        timeoutDuration: 3s
